@@ -1,0 +1,10 @@
+{
+  "name": "Video Play",
+  "short_name": "Video Play",
+  "description": "Gravação de tela e edição de vídeo 100% local.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111113",
+  "theme_color": "#dc2626",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

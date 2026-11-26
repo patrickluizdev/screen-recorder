@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Claquete A/V</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #000; color: #888; font: 16px system-ui, sans-serif; }
+      #flash { position: fixed; inset: 0; background: #fff; display: none; }
+      #hud { position: fixed; left: 16px; bottom: 16px; z-index: 1; mix-blend-mode: difference; color: #fff; }
+      #start { position: fixed; inset: 0; margin: auto; width: 280px; height: 64px; font-size: 18px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <div id="flash"></div>
+    <div id="hud">Claquete parada</div>
+    <button id="start">Iniciar claquete (flash + bipe a cada 2 s)</button>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
